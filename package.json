@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "jest-html-reporter": "^4.3.0",
+    "jest-junit": "^16.0.0"
+  }
+}
